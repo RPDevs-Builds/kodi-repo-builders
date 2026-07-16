@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+
+<addon id="plugin.video.pov" version="5.11.03" name="POV" provider-name="kodifitzwell">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0" />
+		<import addon="script.module.requests" />
+	</requires>
+	<extension point="xbmc.python.pluginsource">
+		<provides>video</provides>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary>What you like to watch.[CR]</summary>
+	</extension>
+</addon>
+
+
+<addon id="plugin.video.dradis" version="5.11.03" name="Dradis" provider-name="kodifitzwell">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0" />
+		<import addon="script.module.requests" />
+	</requires>
+	<extension point="xbmc.python.pluginsource">
+		<provides>video</provides>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary>[COLOR red]Dradis[/COLOR] is a tracking technology used in the re-imagined Battlestar Galactica miniseries and television show, as well as related spinoff media.[CR]</summary>
+	</extension>
+</addon>
+
+<addon id="script.module.magneto" version="5.11.02" name="Magneto Module" provider-name="Magneto">
+	<requires>
+		<import addon="xbmc.python" version="3.0.0" />
+		<import addon="script.module.requests" />
+	</requires>
+	<extension point="xbmc.python.pluginsource">
+		<provides>executable video</provides>
+	</extension>
+	<extension point="xbmc.addon.metadata">
+		<summary>A module to query magnet providers.[CR]</summary>
+	</extension>
+</addon>
+
+</addons>
